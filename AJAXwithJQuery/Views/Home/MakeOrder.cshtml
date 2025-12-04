@@ -1,0 +1,53 @@
+﻿
+
+
+
+<head>
+    <!-- ✅ Load jQuery first -->
+    <script src="https://code.jquery.com/jquery-6.6.0.min.js"></script>
+</head>
+<div class="mb-3">
+    <label class="form-label">OrderId</label>
+    <input type="text" class="form-control" id="txtOrderId" placeholder="Type Order Id">
+</div>
+<div class="mb-3">
+    <label class="form-label">Unit Price</label>
+    <input type="text" class="form-control" id="txtUnitPrice" placeholder="Type Unit Price">
+
+</div>
+<div class="mb-3">
+    <label class="form-label">Quantity</label>
+    <input type="text" class="form-control" id="txtQuantity" placeholder="Type Quantity">
+
+</div>
+<div class="mb-3">
+    <label class="form-label">Total</label>
+    <input type="text" class="form-control" id="txtTotal" readonly>
+
+</div>
+<div class="mb-3">
+    <input type="button" class="btn btn-primary" id="btnSubmit">
+</div>
+
+<script>
+    $("#btnSubmit").click(function () {
+        var url = "/Home/MakeOrder";
+        var order = {};//model ဆောက်လိုက်တာ
+        order.OrderId = $("#txtOrderId").val();//get the user input in the orderid in text box
+        order.UnitPrice = $("#txtUnitPrice").val();
+        order.Quantity = $("#txtUnitPrice").val();
+        $.ajax({
+            url: url,
+            type: "POST",
+            data: order,
+            success: function (response) {
+                var responseorder = JSON.parse(response)
+                $("#txtTotal").val(Number(responseorder.UnitPrice) * Number(responseorder.Quantity))
+            },
+            failed: function (error) {
+                console.log(error);
+            }
+        });
+    })
+   
+</script>

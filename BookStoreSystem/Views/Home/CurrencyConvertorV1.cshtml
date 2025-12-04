@@ -1,0 +1,45 @@
+﻿
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <p>@ViewBag.AmOrpm</p>
+    <a href="/Books/Index">Currency Convertor Version 1</a>
+</div>
+<div>
+    <label for=""></label>
+</div>
+
+
+
+<h1>Currency Convertor Version 1</h1>
+<form action="/Home/CurrencyConvertorV1" method="post">
+    <table>
+        <tr>
+            <td>Choose Currency</td>
+            <td>
+                <select name="selectedCurrency">
+                    @* ဟိုဘက်ကို nameနဲ့သယ်သွားမယ် *@
+                    <option value="x">--SelectOne--</option>
+                    <option value="SDG">Sinagpore Dolor(s$)</option> @* သက်ဆိုင်ရာserverကို သယ်သွားမယ့် valueSDGတန်းဖိုးနဲ့ ပါသွား *@
+                    <option value="USD">American Dolor(s$)</option>
+                    <option value="TBH">Thailand Bath(B)</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Amount</td>
+            <td><input type="text" name="amount" id="" class="" /></td>
+        </tr>
+        <tr>
+            <td>Result(MMK)</td>
+            <td><input type="text" value="@ViewBag.Amount" name="" id="" class="" /></td>
+        </tr>
+        <tr>
+            <td>Amount</td>
+            <td><input type="submit" value="Convert" /></td>
+        </tr>
+
+
+    </table>
+
+</form>

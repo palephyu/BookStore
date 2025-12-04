@@ -1,0 +1,64 @@
+﻿<head>
+    
+
+</head>
+<body onload="filedInputData();">
+    <form action="/Home/CurrencyConvertorV2" method="post">
+        <h1>Currency Convertor Version 2</h1>
+        @if (ViewBag.Errors != null)
+        {
+            <ul>
+                @foreach (var s in ViewBag.Errors)
+                {
+                    @s
+                }
+            </ul>
+        }
+
+
+        <table>
+            <tr>
+                <td>Choose Currency</td>
+                <td>
+                    <select name="selectedCurrency" id="selCurrency">
+                        @* ဟိုဘက်ကို nameနဲ့သယ်သွားမယ် *@
+                        <option value="x">--SelectOne--</option>
+                        <option value="SDG">Sinagpore Dolor(s$)</option> @* သက်ဆိုင်ရာserverကို သယ်သွားမယ့် valueSDGတန်းဖိုးနဲ့ ပါသွား *@
+                        <option value="USD">American Dolor(s$)</option>
+                        <option value="TBH">Thailand Bath(B)</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Amount</td>
+                <td><input type="number" name="amount" id="txtAmount" class="" /></td>
+            </tr>
+            <tr>
+                <td>Result(MMK)</td>
+                <td><input type="text" value="@ViewBag.convertmount" name="" id="" class="" /></td>
+            </tr>
+            <tr>
+                <td>Amount</td>
+                <td><input type="submit" value="Convert" /></td>
+            </tr>
+
+
+        </table>
+
+    </form>
+</body>
+<script type="text/javascript">
+    function filedInputData() {
+        if ("@ViewBag.SelectedCurrency" != "") {
+            document.getElementById("selCurrency").value = "@ViewBag.SelectedCurrency";
+        }
+        if ("@ViewBag.InputAmount" != "0") {
+
+            document.getElementById("txtAmount").value = "@ViewBag.InputAmountt",
+                }
+    }
+</script>
+
+
+
+

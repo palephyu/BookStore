@@ -1,0 +1,46 @@
+﻿@model IEnumerable<BookStoreSystem.ViewModels.VM_BookListItem>
+@{
+    ViewData["Title"] = "Book List";
+}
+
+<h2>Books</h2>
+
+<form method="get" class="mb-3">
+    <input type="text" name="search" value="@Context.Request.Query["search"]" placeholder="Search by name or author" class="form-control" />
+</form>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Cover</th>
+            <th>Name</th>
+            <th>Author</th>
+            <th>Price</th>
+            <th>Rating</th>
+            <th></th>
+        </tr>                                                  
+    </thead>
+    <tbody>
+        @foreach (var book in Model)
+        {
+            <tr>
+                <td>
+                    @if (!string.IsNullOrEmpty(book.CoverImagePath))
+                    {
+                        <img src="@book.CoverImagePath" alt="@book.BookName" width="60" />
+                    }
+                </td>
+                <td>@book.BookName</td>
+                <td>@book.Author</td>
+                <td>@book.Price.ToString("C")</td>
+                <td>@book.AverageRating</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@book.BookId" class="btn btn-info btn-sm">Details</a>
+                    <a asp-action="Edit" asp-route-id="@book.BookId" class="btn btn-warning btn-sm">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@book.BookId" class="btn btn-danger btn-sm">Delete</a>
+                    <a asp-action="Create" asp-route-id="@book.BookId" class="btn btn-danger btn-sm">Create</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

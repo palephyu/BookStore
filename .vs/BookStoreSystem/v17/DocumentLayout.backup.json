@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BookStoreSystem\\BookStoreSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2231F92-1D87-4A8C-A16B-A228D47C28A9}|BookStoreSystem\\BookStoreSystem.csproj|d:\\bookstoresystem\\bookstoresystem\\bookstoresystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2231F92-1D87-4A8C-A16B-A228D47C28A9}|BookStoreSystem\\BookStoreSystem.csproj|solutionrelative:bookstoresystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2231F92-1D87-4A8C-A16B-A228D47C28A9}|BookStoreSystem\\BookStoreSystem.csproj|d:\\bookstoresystem\\bookstoresystem\\bookstoresystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2231F92-1D87-4A8C-A16B-A228D47C28A9}|BookStoreSystem\\BookStoreSystem.csproj|solutionrelative:bookstoresystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\BookStoreSystem\\BookStoreSystem\\BookStoreSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "BookStoreSystem\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\BookStoreSystem\\BookStoreSystem\\BookStoreSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "BookStoreSystem\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T16:05:01.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\BookStoreSystem\\BookStoreSystem\\BookStoreSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BookStoreSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\BookStoreSystem\\BookStoreSystem\\BookStoreSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BookStoreSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T16:04:57.724Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 222,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 801,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

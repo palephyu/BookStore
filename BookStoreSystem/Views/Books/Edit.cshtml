@@ -1,0 +1,21 @@
+﻿@model BookStoreSystem.ViewModels.VM_BookCreateEdit
+@{
+    ViewData["Title"] = "Edit Book";
+}
+
+<h2>Edit Book</h2>
+
+<form asp-action="Edit" method="post" enctype="multipart/form-data">
+    <input type="hidden" asp-for="BookId" />
+    <div class="mb-3">
+        <label asp-for="BookName"></label>
+        <input asp-for="BookName" class="form-control" />
+    </div>
+
+    <!-- other fields same as Create -->
+    @if (!string.IsNullOrEmpty(Model.ExistingCoverPath))
+    {
+        <p>Current cover:</p>
+        <img src="@Model.ExistingCoverPath" width="100" />
+    }
+</form>
